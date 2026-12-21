@@ -846,7 +846,7 @@ task.spawn(function()
     discordLbl.Position = UDim2.new(0.5, 0, 0.5, 148)
     discordLbl.Size = UDim2.new(0, 320, 0, 20)
     discordLbl.BackgroundTransparency = 1
-    discordLbl.Text = "discord.gg/dragonhub"
+    discordLbl.Text = ""
     discordLbl.Font = Enum.Font.GothamBold
     discordLbl.TextSize = 13
     discordLbl.TextColor3 = Color3.fromRGB(180, 200, 255)
@@ -2643,7 +2643,7 @@ function createDragonOverhead(char)
     discordLbl.Size = UDim2.new(1, 0, 0, 30)
     discordLbl.Position = UDim2.new(0, 0, 0, 26)
     discordLbl.BackgroundTransparency = 1
-    discordLbl.Text = "discord.gg/dragonhub"
+    discordLbl.Text = "SEMR1K HUB"
     discordLbl.Font = Enum.Font.GothamBlack
     discordLbl.TextSize = 21
     discordLbl.TextColor3 = billboardColor
