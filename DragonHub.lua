@@ -8205,7 +8205,7 @@ end)
     TL.Size=UDim2.new(0,202,0,34)
     TL.BackgroundTransparency=1
     TL.BorderSizePixel=0
-    TL.Text="DRAGON HUB"
+    TL.Text="SEMR1K HUB"
     TL.TextColor3=Color3.fromRGB(255,255,255)
     TL.TextSize=24
     TL.Font=Enum.Font.GothamBlack
